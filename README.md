@@ -16,7 +16,7 @@ A medical-education app that combines an interactive 3D anatomy explorer, exam p
 
 `Next.js` `React` `Three.js` `OpenAI API` `Supabase` `Clerk`
 
-### Browser agent for application forms
+### [Browser agent for application forms](https://github.com/shiusurya/browser-agent)
 
 An AI agent that fills in long web forms from your own documents, in a browser you can watch. Its first skill is university applications.
 
